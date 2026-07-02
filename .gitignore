@@ -1,0 +1,17 @@
+# Build outputs
+**/build/
+**/outputs/
+
+# IDE
+.idea/
+.hvigor/
+
+# OS
+.DS_Store
+
+# Node
+node_modules/
+oh_modules/
+
+# Local config
+local.properties

@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "HybridDemo"
+    },
+    {
+      "name": "module_desc",
+      "value": "Harmony Flutter Hybrid Demo Entry"
+    },
+    {
+      "name": "entryability_desc",
+      "value": "EntryAbility"
+    },
+    {
+      "name": "entryability_label",
+      "value": "HybridDemo"
+    }
+  ]
+}

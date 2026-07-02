@@ -1,0 +1,9 @@
+{
+  "name": "harmony_flutter_hybrid_demo_host",
+  "version": "1.0.0",
+  "description": "A minimal HarmonyOS host project embedding a Flutter OHOS module.",
+  "main": "",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {}
+}

@@ -1,0 +1,20 @@
+{
+  "routerMap": [
+    {
+      "name": "/flutter/container",
+      "pageSourceFile": "src/main/ets/pages/FlutterContainerPage.ets",
+      "buildFunction": "flutterContainerEntry",
+      "data": {
+        "description": "Flutter container page"
+      }
+    },
+    {
+      "name": "/native/detail",
+      "pageSourceFile": "src/main/ets/pages/RootPage.ets",
+      "buildFunction": "nativeDetailBuilder",
+      "data": {
+        "description": "Native detail page"
+      }
+    }
+  ]
+}

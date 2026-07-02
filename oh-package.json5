@@ -1,0 +1,13 @@
+{
+  "modelVersion": "5.0.0",
+  "name": "harmony_flutter_hybrid_demo",
+  "version": "1.0.0",
+  "description": "HarmonyOS host embedding a Flutter OHOS module.",
+  "dependencies": {},
+  "devDependencies": {},
+  "overrides": {
+    "@ohos/flutter_module": "file:../flutter_module/.ohos/flutter_module",
+    "@ohos/flutter_ohos": "file:/Users/ypmma106/fvm/versions/oh_flutter/3.35.8-ohos-1.0.1/bin/cache/artifacts/engine/ohos-arm64/flutter_embedding_debug.har",
+    "flutter_native_arm64_v8a": "file:/Users/ypmma106/fvm/versions/oh_flutter/3.35.8-ohos-1.0.1/bin/cache/artifacts/engine/ohos-arm64/arm64_v8a_debug.har"
+  }
+}
